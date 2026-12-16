@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REPO UNAL</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Letras difuminadas de fondo (las genera app.js al azar) -->
+  <div id="letras-fondo" aria-hidden="true"></div>
+
+  <!-- ENCABEZADO -->
+  <header class="hero">
+    <!-- Escudo UNAL: guarda la imagen como escudo.png junto a este HTML -->
+    <img class="escudo" src="escudo.png" alt="" aria-hidden="true">
+
+    <!-- Logo de Seeds: guarda la imagen como seeds.png junto a este HTML -->
+    <img id="logo-seeds-defecto" class="logo-seeds" src="seeds.png" alt="Seeds">
+
+    <h1 class="titulo">
+      <span class="repo">REPO</span>
+      <span class="unal">UNAL</span>
+    </h1>
+  </header>
+
+  <!-- PESTAÑAS (las genera app.js a partir de datos.js) -->
+  <nav id="pestanas" class="pestanas"></nav>
+
+  <main>
+    <!-- PANELES DE CADA SECCIÓN (los genera app.js) -->
+    <div id="paneles"></div>
+
+    <!-- VISTA INTERNA DE UNA MATERIA (única, sirve para todas las secciones) -->
+    <section id="materia" class="panel">
+      <button id="volver" class="volver">← Volver</button>
+      <h2 id="materia-titulo"></h2>
+      <ul id="materia-pdfs" class="pdfs"></ul>
+    </section>
+  </main>
+    <!-- BURBUJA DE CONTACTO (aparece al final de todas las vistas) -->
+  <footer class="contacto">
+    <div class="burbuja">
+      <p class="contacto-nombre">KEVIN DAVID ARISTIZABAL</p>
+      <p class="contacto-rol">Creador de REPO UNAL</p>
+      <ul class="contacto-links">
+        <li><a href="mailto:karistizabalg@unal.edu.co">✉ karistizabalg@unal.edu.co</a></li>
+        <li><a href="https://www.instagram.com/da.ves51/" target="_blank" rel="noopener noreferrer">◎@da.ves51</a></li>
+        <li><a href="https://wa.me/573114174322" target="_blank" rel="noopener noreferrer">☏ WhatsApp</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

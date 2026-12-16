@@ -72,7 +72,7 @@ const SECCIONES = [
     id: "nacho",
     nombre: "NACHO",
     tema : { verde: "#f2ff38", verdeOscuro: "#344264", fondo: "#7190d8"},
-    logo:"C:/Users/Usser/Desktop/REPO_UNAL/seeds_nacho.png",
+    logo:"img/seeds_nacho.png",
     pdfs: [
       // { titulo: "Ejemplo", archivo: "pdfs/nacho/ejemplo.pdf" },
     ],
@@ -84,7 +84,7 @@ const SECCIONES = [
     nombre: "ING. ELÉCTRICA",
     tema: { verde: "#ff8a1d", verdeOscuro: "#f89b30", fondo: "#000000" },
     pdfs: [],
-    logo: "C:/Users/Usser/Desktop/REPO_UNAL/seeds_electrica.png",
+    logo: "img/seeds_electrica.png",
     materias: [
       { nombre: "Circuitos I", icono: "Ω", pdfs: [{titulo: "Resumen Nodos", enlace:"https://acortar.link/RzO6wM"},
                                                   {titulo: "Resumen Mallas", enlace:"https://acortar.link/2OenIG"}
@@ -111,7 +111,7 @@ const SECCIONES = [
     id: "sistemas",
     nombre: "ING. SISTEMAS",
     tema: {verde:"#0A2c52", verdeOscuro:"#0f4f99", fondo:"#1667c2" },
-    logo:"C:/Users/Usser/Desktop/REPO_UNAL/seeds_sistemas.png",
+    logo:"img/seeds_sistemas.png",
     pdfs: [],
     materias: []
   },
@@ -121,7 +121,7 @@ const SECCIONES = [
     nombre: "ING. QUÍMICA",
     tema: {verde: "#b8501e", verdeOscuro:"#1e4a36", fondo:"#f3dce2"},
     pdfs: [],
-    logo:"C:/Users/Usser/Desktop/REPO_UNAL/seeds_quimica.png",
+    logo:"img/seeds_quimica.png",
     materias: [
       {nombre:"Química General", icono:"Pb", pdfs:[]},
       {nombre:"Química Orgánica", icono:"Fe³⁺", pdfs:[]},

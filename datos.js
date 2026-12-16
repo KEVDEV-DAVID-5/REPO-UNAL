@@ -81,7 +81,7 @@ const SECCIONES = [
 
   {
     id: "electrica",
-    nombre: "ING. ELÉCTRICA",
+    nombre: "ING. ELÉCTRICAPE",
     tema: { verde: "#ff8a1d", verdeOscuro: "#f89b30", fondo: "#000000" },
     pdfs: [],
     logo: "img/seeds_electrica.png",

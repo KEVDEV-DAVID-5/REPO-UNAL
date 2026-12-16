@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const pdfsMateria    = document.getElementById("materia-pdfs");
   const btnVolver      = document.getElementById("volver");
   const logoSeeds = document.getElementById("logo-seeds-defecto");
-  const LOGO_DEFECTO = "seeds.png"
+  const LOGO_DEFECTO = "img/seeds.png"
 
   let seccionActual = null;
 

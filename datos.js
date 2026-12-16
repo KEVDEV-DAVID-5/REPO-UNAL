@@ -4,7 +4,7 @@
    TODO el contenido vive aquí. No necesitas tocar index.html ni app.js
    para agregar cosas.
 
-   ► AGREGAR UNA SECCIÓN NUEVA (pestaña):
+   ► AGREGAR UNA SECCIÓN NUEVA (pestaña)
      copia un bloque { id: ..., nombre: ... } dentro de SECCIONES.
 
    ► AGREGAR UN PDF DIRECTO A UNA SECCIÓN:

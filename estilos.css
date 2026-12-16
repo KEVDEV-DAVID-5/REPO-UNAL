@@ -1,0 +1,280 @@
+* ---------- TIPOGRAFÍA: ORELO ----------
+   Orelo es una fuente comercial (Pizzatypefaces), no viene incluida.
+   1. Consíguela (o su versión de prueba) en formato .woff2 / .otf
+   2. Guárdala en una carpeta "fuentes/" con el nombre Orelo.woff2
+      (si es .otf, cambia la extensión y format("opentype") abajo)
+   Mientras no esté, la página usa una sans-serif del sistema. */
+@font-face {
+  font-family: "Orelo";
+  src: url("fuentes/Orelo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Colores por defecto. Cada sección puede sobrescribir
+   --verde, --verde-oscuro y --fondo desde datos.js (campo "tema"). */
+:root {
+  --color-superior: #f4f4ad;
+  --verde: #477d59;
+  --verde-oscuro: #4f7a14;
+  --fondo: #f4f4ad;
+  --texto: #1d211d;
+  --gris: #7b827b;
+  --linea: #e3e7e3;
+  --fuente: "Orelo", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--fuente);
+  min-height: 100vh;
+}
+
+/* ---------- LETRAS DIFUMINADAS EN DIAGONAL ---------- */
+#letras-fondo {
+  position: fixed;
+  inset: -30%;
+  z-index: 0;
+  overflow: hidden;
+  transform: rotate(-28deg);
+  pointer-events: none;
+}
+#letras-fondo span {
+  position: absolute;
+  font-weight: 800;
+  color: var(--verde);
+  filter: blur(3px);
+  user-select: none;
+}
+#letras-fondo span {
+  animation: flotar var(--dur, 10s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+@keyframes flotar {
+  from { transform: translate(0, 0) rotate(0deg); }
+  to   { transform: translate(var(--dx), var(--dy)) rotate(var(--giro)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #letras-fondo span { animation: none; }
+}
+
+header, nav, main { position: relative; z-index: 1; }
+
+/* ---------- ENCABEZADO ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  padding: 110px 8vw 70px;
+  border-bottom: 3px solid var(--verde);
+}
+
+.escudo {
+  position: absolute;
+  right: 4vw;
+  top: 50%;
+  height: 120%;
+  transform: translateY(-50%) rotate(-12deg);
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.logo-seeds {
+  position: absolute;
+  top: 20px;
+  left: 24px;
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.titulo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  line-height: 0.92;
+  font-size: clamp(90px, 22vw, 260px);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+.repo { color: var(--verde); }
+.unal {
+  color: #ffffff;
+  -webkit-text-stroke: 4px var(--verde-oscuro);
+  paint-order: stroke fill;
+  text-shadow: 0 6px 18px rgba(79, 122, 20, 0.35);
+}
+
+/* ---------- PESTAÑAS ----------
+   Con scroll horizontal para que quepan muchas carreras. */
+.pestanas {
+  display: flex;
+  overflow-x: auto;
+  background: #fff;
+  border-bottom: 1px solid var(--linea);
+}
+.pestana {
+  flex: 0 0 auto;
+  padding: 18px 32px;
+  background: none;
+  border: none;
+  border-right: 1px solid var(--linea);
+  color: var(--gris);
+  font-family: var(--fuente);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.pestana:hover { color: var(--texto); }
+.pestana.activa {
+  color: var(--texto);
+  box-shadow: inset 0 -3px 0 var(--verde);
+}
+
+/* ---------- PANELES ---------- */
+main { padding: 0 0 60px; background: rgba(255, 255, 255, 0.85); }
+.panel { display: none; }
+.panel.activo { display: block; }
+
+.lista li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 8vw;
+  border-bottom: 1px solid var(--linea);
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, padding-left 0.25s;
+}
+.lista li:hover {
+  background: var(--verde);
+  color: var(--sobre-verde, #fff);
+  padding-left: calc(8vw + 16px);
+}
+
+.icono {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--verde);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--verde-oscuro);
+  font-size: 1.15rem;
+  font-weight: 700;
+  transition: border-color 0.25s, color 0.25s, transform 0.25s;
+}
+.lista li:hover .icono {
+  border-color: var(--sobre-verde, #fff);
+  color: var(--sobre-verde, #fff);
+  transform: rotate(8deg) scale(1.08);
+}
+
+/* Vista interna de una materia */
+#materia { padding: 30px 8vw; }
+#materia h2 { margin: 14px 0 20px; color: var(--verde-oscuro); }
+
+/* PDFs directos de una sección */
+.pdfs-seccion { padding: 30px 8vw; }
+
+.volver {
+  background: none;
+  border: 1px solid var(--verde);
+  color: var(--verde-oscuro);
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: var(--fuente);
+  font-size: 0.95rem;
+}
+.volver:hover { background: var(--verde); color: #fff; }
+
+.pdfs { list-style: none; }
+.pdfs li { border-bottom: 1px solid var(--linea); }
+.pdfs a {
+  display: block;
+  padding: 14px 4px;
+  color: var(--texto);
+  text-decoration: none;
+}
+.pdfs a:hover { color: var(--verde-oscuro); }
+.palabra { display: inline-block; white-space: nowrap; }
+.letra {
+  display: inline-block;
+  transform-origin: 50% 0;   /* el pivote está arriba, como un péndulo */
+}
+
+.pdfs a:hover .letra,
+.pdfs a:focus-visible .letra,
+.pdfs a:active .letra {
+  animation: pendulo 1.3s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 55ms);
+}
+
+@keyframes pendulo {
+  0%, 100% { transform: rotate(-10deg); }
+  50%      { transform: rotate(10deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pdfs a:hover .letra,
+  .pdfs a:focus-visible .letra,
+  .pdfs a:active .letra { animation: none; }
+}
+.vacio { color: var(--gris); padding: 14px 4px; font-style: italic; }
+
+/* ---------- BURBUJA DE CONTACTO ---------- */
+.contacto {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  padding: 50px 6vw 70px;
+}
+
+.burbuja {
+  background: var(--verde);
+  color: var(--sobre-verde, #fff);
+  padding: 28px 44px;
+  border-radius: 40px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  animation: burbujeo 6s ease-in-out infinite alternate;
+}
+
+.contacto-nombre {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+.contacto-rol {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 14px;
+}
+
+.contacto-links { list-style: none; display: grid; gap: 8px; }
+.contacto-links a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 1rem;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+.contacto-links a:hover { transform: scale(1.08); text-decoration: underline; }
+
+@keyframes burbujeo {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .burbuja { animation: none; }
+}

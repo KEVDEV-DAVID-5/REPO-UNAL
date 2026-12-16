@@ -6,7 +6,7 @@
    Mientras no esté, la página usa una sans-serif del sistema. */
 @font-face {
   font-family: "Orelo";
-  src: url("fuentes/Orelo.woff2") format("woff2");
+  src: url("Orelo-Variable-Trial-BF674e8075c56de.otf") format("truetype");
   font-weight: 100 900;
   font-display: swap;
 }

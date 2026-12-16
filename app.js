@@ -165,7 +165,8 @@ function pintarPdfs(ul, items) {
     const cont = document.getElementById("letras-fondo");
     if (!cont) return;
     const abc = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
-    for (let i = 0; i < 150; i++) {
+    const cantidad = window.innerWidth < 600 ? 50 : 150;
+    for (let i = 0; i < cantidad; i++) {
       const s = document.createElement("span");
       s.textContent = abc[Math.floor(Math.random() * abc.length)];
       s.style.left = Math.random() * 100 + "%";

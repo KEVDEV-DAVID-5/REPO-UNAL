@@ -161,17 +161,20 @@ function pintarPdfs(ul, items) {
 
   /* ---------- Letras difuminadas de fondo ---------- */
 
-  (function () {
+    (function () {
     const cont = document.getElementById("letras-fondo");
     if (!cont) return;
+    const movil = window.innerWidth < 700;
+    const cantidad = movil ? 28 : 150;
+    const tamMin = movil ? 40 : 40;
+    const tamVar = movil ? 70 : 140;
     const abc = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
-    const cantidad = window.innerWidth < 600 ? 50 : 150;
     for (let i = 0; i < cantidad; i++) {
       const s = document.createElement("span");
       s.textContent = abc[Math.floor(Math.random() * abc.length)];
       s.style.left = Math.random() * 100 + "%";
       s.style.top = Math.random() * 100 + "%";
-      s.style.fontSize = 40 + Math.random() * 140 + "px";
+      s.style.fontSize = tamMin + Math.random() * tamVar + "px";
       s.style.opacity = 0.05 + Math.random() * 0.1;
       s.style.filter = "blur(" + (2 + Math.random() * 4) + "px)";
       s.style.setProperty("--dx", (Math.random() * 60 - 30) + "px");

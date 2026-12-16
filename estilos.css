@@ -278,3 +278,33 @@ main { padding: 0 0 60px; background: rgba(255, 255, 255, 0.85); }
 @media (prefers-reduced-motion: reduce) {
   .burbuja { animation: none; }
 }
+
+/* ---------- CELULAR ---------- */
+@media (max-width: 600px) {
+  .hero { min-height: 60vh; padding: 100px 6vw 40px; }
+  .logo-seeds { width: 70px; height: 70px; top: 16px; left: 16px; }
+
+  .pestana { padding: 14px 20px; font-size: 0.9rem; }
+
+  .lista li { font-size: 1.1rem; padding: 16px 6vw; gap: 14px; }
+  .icono { width: 38px; height: 38px; font-size: 1rem; }
+
+  #materia, .pdfs-seccion { padding: 24px 6vw; }
+
+  .contacto { padding: 36px 5vw 50px; }
+  .burbuja { padding: 22px 24px; border-radius: 30px; max-width: 100%; }
+  .contacto-links a { overflow-wrap: anywhere; }
+}
+
+/* Que el hover de las materias solo actúe con mouse, no con el dedo */
+@media (hover: none) {
+  .lista li:hover {
+    background: none;
+    color: inherit;
+    padding-left: 8vw;
+  }
+  .lista li:active {
+    background: var(--verde);
+    color: var(--sobre-verde, #fff);
+  }
+}

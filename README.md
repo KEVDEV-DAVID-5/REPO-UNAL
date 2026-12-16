@@ -1,2 +1,2 @@
 # REPO-UNAL
-Repositorio web de material de estudio organizado por carreras y materias de la Universidad Nacional. Cada materia reúne enlaces a recursos, con un tema de color propio por carrera y animaciones. HTML, CSS y JavaScript puro.
+REPO UNAL es una página web que reúne material de estudio por carrera y materia: Escuela de Matemáticas, Ingeniería Eléctrica, Química, Sistemas y más. Cada carrera tiene su propia identidad visual, con colores y logo distintos, y cada materia abre una lista de enlaces a recursos como resúmenes, simulacros y talleres. Incluye letras de fondo animadas, efectos al pasar el mouse y una burbuja de contacto. Está construida solo con HTML, CSS y JavaScript, sin frameworks, así que se despliega fácil en Vercel o GitHub Pages.

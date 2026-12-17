@@ -129,7 +129,10 @@ const SECCIONES = [
     pdfs: [],
     logo:"img/seeds_quimica.png",
     materias: [
-      {nombre:"Química General", icono:"Pb", pdfs:[]},
+      {nombre:"Química General", icono:"Pb", pdfs:[{titulo:"Parcial1_Corte3", enlace:"https://acortar.link/jloWAm"},
+                                                   {titulo:"Parcial2_Corte3", enlace:"https://acortar.link/J220hZ"},
+                                                   {titulo:"Parcial3_Corte3", enlace:"https://acortar.link/rWHUQ0"}
+                                                  ]},
       {nombre:"Química Orgánica", icono:"Fe³⁺", pdfs:[]},
       {nombre:"Fundamentos de Biotecnología", icono:"〰—", pdfs:[]},
       {nombre:"Fenómenos de Transporte", icono:"⎔", pdfs:[]},

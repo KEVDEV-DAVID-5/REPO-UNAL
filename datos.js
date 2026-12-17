@@ -43,10 +43,15 @@ const SECCIONES = [
           // { titulo: "Taller 1", archivo: "pdfs/varias-variables/taller1.pdf" },
         ]
       },
-      { nombre: "Ecuaciones diferenciales", icono: "y′", pdfs: [] },
-      { nombre: "Matemáticas básicas",      icono: "π",  pdfs: [] },
-      { nombre: "Matemáticas discretas",    icono: "△",  pdfs: [] },
-      { nombre: "Cálculo Diferencial",      icono: "∜",  pdfs: []},
+      { nombre: "Ecuaciones diferenciales", icono: "y′", pdfs: [{titulo:"Resumen Ecuaciones Diferenciales", enlace:"https://acortar.link/yLQKid"}] },
+      { nombre: "Matemáticas básicas",      icono: "π",  pdfs: [{titulo:"Resumen Matemáticas Básicas Segundo Corte", enlace:"https://ia601602.us.archive.org/2/items/resumen_segundo_corte/resumen_segundo_corte.pdf"},
+                                                                {titulo:"Parcial1_Corte2", enlace:"https://acortar.link/bIhAoy"},
+                                                                {titulo:"Parcial2_Corte2", enlace:"https://acortar.link/2PqcNN"}
+      ]},
+      { nombre: "Matemáticas discretas",    icono: "△",  pdfs: [{titulo:"Resumen Matemáticas Discretas Segundo Corte", enlace:"https://acortar.link/qOs5ur"}]},
+      { nombre: "Cálculo Diferencial",      icono: "∜",  pdfs: [{titulo:"Parcial1_Corte2", enlace:"https://acortar.link/S4TtDx"},
+                                                                {titulo:"Parcial2_Corte2", enlace:"https://acortar.link/ZSaNxP"},
+      ]},
       { nombre: "Geometría Vectorial",      icono: "∴", pdfs:[]},
 
       { nombre: "Cálculo Integral",         icono:  "∭", pdfs:[{titulo:"Resumen Cálculo Integral Segundo Corte", enlace:"https://acortar.link/WOYfcZ"}]},
@@ -81,7 +86,7 @@ const SECCIONES = [
 
   {
     id: "electrica",
-    nombre: "ING. ELÉCTRICAPE",
+    nombre: "ING. ELÉCTRICA",
     tema: { verde: "#ff8a1d", verdeOscuro: "#f89b30", fondo: "#000000" },
     pdfs: [],
     logo: "img/seeds_electrica.png",

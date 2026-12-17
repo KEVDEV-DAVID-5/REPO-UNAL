@@ -92,10 +92,11 @@ const SECCIONES = [
     logo: "img/seeds_electrica.png",
     materias: [
       { nombre: "Circuitos I", icono: "Ω", pdfs: [{titulo: "Resumen Nodos", enlace:"https://acortar.link/RzO6wM"},
-                                                  {titulo: "Resumen Mallas", enlace:"https://acortar.link/2OenIG"}
+                                                  {titulo: "Resumen Mallas", enlace:"https://acortar.link/2OenIG"},
+                                                  {titulo: "Resumen Bobinas y Capacitores AC", enlace:"https://acortar.link/bI8gGT"}
                                                   
       ] },
-      { nombre: "Circuitos II", icono:"⏦", pdfs:[]},
+      { nombre: "Circuitos II", icono:"⏦", pdfs:[{titulo:"Resumen AMP-OP", enlace:"https://acortar.link/92DaE6"}]},
       { nombre: "Electrónica análoga I", icono: "⊥", pdfs:[]},
       { nombre: "Teoría electromagnética", icono: "⏧", pdfs:[]},
       { nombre: "Señales y Sistemas Lineales", icono: "⏚", pdfs:[]},
